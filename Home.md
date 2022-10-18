@@ -1,6 +1,9 @@
 # Raspberry Pi Homeserver
 All apps are deployed with `docker-compose`
 
+## Screenshot
+![homer](https://user-images.githubusercontent.com/8393701/196531644-807fbf96-9148-4b5e-9ff9-67b3a1f887e7.png)
+
 ## Networking
 ```
                                    +----------------------------------------------+                 
