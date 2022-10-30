@@ -5,3 +5,4 @@
 * [Homer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Homer)
 * [Jellyfin](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Jellyfin)
 * [Nextcloud](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nextcloud)
+* [Manual Steps](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Manual-Steps)
