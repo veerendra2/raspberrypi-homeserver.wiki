@@ -1,13 +1,25 @@
 # Manual Steps
-1. Write OS Image on SD card
-   
-   >_*This project is only test with Ubunut 22.04 LTS_
-   * Download [RaspberryPI OS Imager](https://www.raspberrypi.com/software/)
+> _*Below documentation refers `user` as `veerendra` and IP as `192.168.0.120`. Please change these values according your requirement_
 
-2. Copy ssh keys to Pi for password less authentication
-   > Below command should run on your machine(that you connect Pi)
+## Write OS Image on SD card
+
+* Download [RaspberryPI OS Imager](https://www.raspberrypi.com/software/)
+
+Configure `hostname`, `user`, `wlan` and `locale` like below by clicking :gear: and click `WRITE`
+
+<img src="https://user-images.githubusercontent.com/8393701/200187633-1f13925b-55f5-422c-ad08-2ae16165e631.png" alt="ufw" width="400"/>
+<img src="https://user-images.githubusercontent.com/8393701/200187676-db43d300-5aa0-4c70-aad2-f6bf0225146c.png" alt="ufw" width="400"/>
+
+## Configure your machine
+> Below command should run on your machine(that you connect Pi)
+
+* Copy ssh keys to Pi for password less authentication
+   
    ```
-   $ ssh-copy-id veerendra@192.168.0.120
+   $ PIUSER="veerendra"
+   $ PIIP="192.168.0.120"
+   
+   $ ssh-copy-id $PIUSER@$PIIP
    veerendra@192.168.0.120's password:
 
    Number of key(s) added: 1
@@ -15,7 +27,7 @@
    Now try logging into the machine, with:   "ssh 'veerendra@192.168.0.120'"
    and check to make sure that only the key(s) you wanted were added.
    ```
-   * Add ssh config
+* Add ssh config
    ```
    cat >> ~/.ssh/config <<EOF
    Host atom
@@ -23,27 +35,28 @@
      user veerendra
    EOF
    ```
-3. Login into Pi and Set `root` user password
-   > Below command should Pi
+## Configure your Pi
+   > Below command should on Pi
+1. Login into Pi and Set `root` user password
    ```
    veerendra@atom:~$ sudo passwd
    New password:
    Retype new password:
    passwd: password updated successfully
    ```
-4. Make the user `sudoer`
-   > Below command should Pi
-   
+2. Make the user `sudoer`
+  
    * Login into pi and run below commands
     ```
-    veerendra@atom:~$ MYUSER="veerendra"
-    veerendra@atom:~$ echo "$MYUSER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/$MYUSER
+    veerendra@atom:~$ PIUSER="veerendra"
+
+    veerendra@atom:~$ echo "$PIUSER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/$MYUSER
     [sudo] password for veerendra:
     veerendra ALL=(ALL:ALL) NOPASSWD: ALL
     ```
     * Make sure you specify same user and IP in [inventory.yml#L5-L6](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/inventory.yml#L5-L6)
-5. (Optional) Sometimes, `eth0` interface won't `up`. Make the `eth0` interface if required
-   > Below command should Pi
+3. (Optional) Sometimes, `eth0` interface won't `up`. Make the `eth0` interface if required
+
    ```
    $ sudo ip link set eth0 up
    $ sudo dhclient eth0
