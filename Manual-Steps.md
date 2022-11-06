@@ -1,5 +1,5 @@
 # Manual Steps
-1. Make OS Image on SD card
+1. Write OS Image on SD card
    
    >_*This project is only test with Ubunut 22.04 LTS_
    * Download [RaspberryPI OS Imager](https://www.raspberrypi.com/software/)
