@@ -22,3 +22,9 @@
     veerendra ALL=(ALL:ALL) NOPASSWD: ALL
     ```
     * Make sure you specify same user and IP in [inventory.yml#L5-L6](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/inventory.yml#L5-L6)
+4. (Optional) Sometimes, `eth0` interface won't `up`. Make the `eth0` interface if required
+   ```
+   $ sudo ip link set eth0 up
+   $ sudo dhclient eth0
+   $ ip a show eht0
+   ```
