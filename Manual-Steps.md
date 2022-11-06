@@ -1,5 +1,5 @@
 # Manual Steps
-> _*Below documentation refers `user` as `veerendra` and IP as `192.168.0.120`. Please change these values according your requirement_
+> _*Below documentation referred `user` as `veerendra`, `hostname` as `atom` and IP as `192.168.0.120`. Please change these values according your requirement_
 
 ## Write OS Image on SD card
 
