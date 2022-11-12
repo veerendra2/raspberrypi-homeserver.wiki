@@ -58,7 +58,8 @@ Configure `hostname`, `user`, `wlan` and `locale` like below by clicking :gear: 
 3. (Optional) Sometimes, `eth0` interface won't `up`. Make the `eth0` interface if required
 
    ```
-   $ sudo ip link set eth0 up
-   $ sudo dhclient eth0
-   $ ip a show eht0
+   $ sudo netplan set ethernets.eth0.dhcp4=true
+   $ sudo netplan try
+   $ sudo netplan generate
+   $ sudo netplan apply
    ```
