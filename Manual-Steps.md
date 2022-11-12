@@ -50,7 +50,7 @@ Configure `hostname`, `user`, `wlan` and `locale` like below by clicking :gear: 
     ```
     veerendra@atom:~$ PIUSER="veerendra"
 
-    veerendra@atom:~$ echo "$PIUSER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/$MYUSER
+    veerendra@atom:~$ echo "$PIUSER ALL=(ALL:ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/$PIUSER
     [sudo] password for veerendra:
     veerendra ALL=(ALL:ALL) NOPASSWD: ALL
     ```
