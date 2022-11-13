@@ -55,11 +55,22 @@ Configure `hostname`, `user`, `wlan` and `locale` like below by clicking :gear: 
     veerendra ALL=(ALL:ALL) NOPASSWD: ALL
     ```
     * Make sure you specify same user and IP in [inventory.yml#L5-L6](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/inventory.yml#L5-L6)
-3. (Optional) Sometimes, `eth0` interface won't `up`. Make the `eth0` interface if required
-
+3. (Optional)Set static IPs to interfaces
+   * This will also bring up the `eth0` internface which some won't come up by default
    ```
-   $ sudo netplan set ethernets.eth0.dhcp4=true
+   # Set static IP for eht0
+   $ sudo netplan set ethernets.eth0.dhcp4=false
+   $ sudo netplan set ethernets.eth0.addresses=[192.168.0.120/24]
+   $ sudo netplan set ethernets.eth0.gateway4=192.168.0.1
+   $ sudo netplan set ethernets.eth0.nameservers.addresses=1.1.1.1
    $ sudo netplan try
-   $ sudo netplan generate
+   $ sudo netplan apply
+  
+   # Set static IP of wlan0
+   $ sudo netplan set ethernets.wlan.dhcp4=false
+   $ sudo netplan set ethernets.wlan.addresses=[192.168.0.130/24]
+   $ sudo netplan set ethernets.wlan.gateway4=192.168.0.1
+   $ sudo netplan set ethernets.wlan.nameservers.addresses=1.1.1.1
+   $ sudo netplan try
    $ sudo netplan apply
    ```
