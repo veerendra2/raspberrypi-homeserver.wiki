@@ -2,7 +2,7 @@
 All apps are deployed with `docker-compose`
 
 ## Screenshot
-![homer](https://user-images.githubusercontent.com/8393701/196531644-807fbf96-9148-4b5e-9ff9-67b3a1f887e7.png)
+![image](https://user-images.githubusercontent.com/8393701/203421293-02dcc50e-f029-492c-9884-ba18e555c606.png)
 
 ## Networking
 ```
