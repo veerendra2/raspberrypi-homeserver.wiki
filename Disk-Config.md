@@ -1,7 +1,6 @@
-# Tips and tricks
-### Disk Configurations
+# Disk Configurations
+### List block devices
 ```
-# List block devices
 $ lsblk -f
 NAME        FSTYPE   FSVER LABEL        UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
 loop6       squashfs 4.0                                                           0   100% /snap/core18/2622
@@ -12,8 +11,10 @@ sda
 mmcblk0
 ├─mmcblk0p1 vfat     FAT32 system-boot  D7E2-9D99                             104.6M    58% /boot/firmware
 └─mmcblk0p2 ext4     1.0   writable     b09bb4c8-de4d-4ce6-a93f-30c4c9241a58  213.8G     5% /
+```
 
-# Format as ext4
+### Create file system
+```
 $ sudo mkfs -t ext4 /dev/sda1
 mke2fs 1.46.5 (30-Dec-2021)
 /dev/sda1 contains a ext4 file system labelled 'usb-ext-hdd1'
@@ -31,14 +32,21 @@ Writing inode tables: done
 Creating journal (262144 blocks):
 done
 Writing superblocks and filesystem accounting information: done
+```
 
-# Set label
+### Set `label` to partition
+```
 $ sudo e2label /dev/sda1 usb-ext-hdd1
+```
 
+### Mount partition
+```
 # Mount
 $ sudo mount -t ext4 /dev/sda1 /media/disk1
+```
 
-# fstab config
+### fstab config
+```
 $ cat /etc/fstab
 ...
 LABEL="usb-ext-hdd1" /media/disk1 ext4 rw,async,noauto 0 0

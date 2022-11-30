@@ -6,4 +6,5 @@
 * [Homer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Homer)
 * [Jellyfin](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Jellyfin)
 * [Nextcloud](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nextcloud)
-* [Tips and tricks](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Miscellaneous)
+### Tips and tricks
+  * [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
