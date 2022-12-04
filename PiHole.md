@@ -20,8 +20,8 @@ Below are the docker containers deployed with `docker-compose.yml`
 | Config | Description |
 | ------ | ----------- |
 | [apps/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/.env) | Pihole configuration |
-| [apps/pihole/dnsmasq.d/80-dhcp-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/80-dhcp-options.conf) | - Extra dhcp configuration when dhcp-helper being used </br> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
-| [apps/pihole/dnsmasq.d/99-dnsmasq-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/99-dnsmasq-options.conf) | - Extra dhcp configuration when dhcp-helper being used </br> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
+| [apps/pihole/dnsmasq.d/80-dhcp-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/80-dhcp-options.conf) | - Extra dhcp configuration when dhcp-helper being used <br/> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
+| [apps/pihole/dnsmasq.d/99-dnsmasq-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/99-dnsmasq-options.conf) | - Extra dhcp configuration when dhcp-helper being used <br/> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
 | [apps/pihole/pihole/custom.list](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/pihole/custom.list) | Custom DNS entries |
 | [apps/nginx/locations/portainer.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/portainer.conf) | Nginx reverse proxy config |
 
