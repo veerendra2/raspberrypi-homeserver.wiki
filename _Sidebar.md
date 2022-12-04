@@ -1,14 +1,14 @@
-### Raspberry Pi
+# Raspberry Pi
 * [Manual Steps](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Manual-Steps)
-* [Firewall]()
-### Apps
+* [Firewall](https://github.com/veerendra2/raspberrypi-homeserver/wiki/ufw)
+# Apps
 * [Nginx](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nginx)
 * [PiHole](https://github.com/veerendra2/raspberrypi-homeserver/wiki/PiHole)
 * [Monitoring](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Monitoring)
-* [Potainer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Potainer)
+* [Potainer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Portainer)
 * [Homer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Homer)
 * [Jellyfin](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Jellyfin)
 * [Nextcloud](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nextcloud)
-* [Filebrowser]()
-### Tips and tricks
-  * [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
+* [Filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Filebrowser)
+# Tips and tricks
+* [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
