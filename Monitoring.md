@@ -31,4 +31,3 @@ This stack includes below components and its dashboards in grafana
 
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/34#issuecomment-1326854587
-* 
