@@ -7,7 +7,7 @@
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No (`root` user)           |
 | Default password                                                             | No (Signup on first start) |
-
+| Reverse Proxy Location | `/jellyfin` |
 ***
 
 * Docker compose project [apps/jellyfin/docker-compose.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/jellyfin/docker-compose.yml)
