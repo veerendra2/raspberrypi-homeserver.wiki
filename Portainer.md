@@ -4,7 +4,7 @@
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default credentials                                                              | - Username: `admin` <br/> - Password: [changeme](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/portainer/secrets/portainer_admin_password.txt) |
+| Default credentials                                                              | - Username: `admin` <br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/portainer/secrets/portainer_admin_password.txt) |
 | Reverse Proxy Location | `/portainer` |
 
 ***
