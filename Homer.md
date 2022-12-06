@@ -5,6 +5,7 @@
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
 | Default passwords                                                             | NA |
+| Reverse Proxy Location | `/` |
 
 ***
 
