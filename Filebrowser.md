@@ -5,7 +5,7 @@
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No(`root` user)           |
 | Default password                                                             | `admin`/`admin` |
-
+| Reverse Proxy Location | `/filebrowser` |
 ***
 
 * Docker compose project [apps/filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/filebrowser)
