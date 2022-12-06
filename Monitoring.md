@@ -6,6 +6,7 @@
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes                                                                                                                                         |
 | Default password                                                             | [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/secrets/grafana_admin_password.txt) for grafana |
+| Reverse Proxy Location | - `/grafana` <br/> - `/prometheus`
 
 ***
 
