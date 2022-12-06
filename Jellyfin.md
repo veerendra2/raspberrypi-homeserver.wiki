@@ -6,7 +6,7 @@
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No (`root` user)           |
-| Default password                                                             | No (Signup on first start) |
+| Default Credentials                                                             | No (Signup on first start) |
 | Reverse Proxy Location | `/jellyfin` |
 ***
 
