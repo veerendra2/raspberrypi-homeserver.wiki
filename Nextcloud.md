@@ -4,7 +4,7 @@
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default Credentials                                                              | - Username: [admin](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nextcloud/secrets/nextcloud_admin_user.txt) <br/>- Password: [changeme](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nextcloud/secrets/nextcloud_admin_password.txt)  |
+| Default Credentials                                                              | - Username: [`admin`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nextcloud/secrets/nextcloud_admin_user.txt) <br/>- Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nextcloud/secrets/nextcloud_admin_password.txt)  |
 | Reverse Proxy Location | `/nextcloud` |
 ***
 
