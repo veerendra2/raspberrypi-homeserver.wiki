@@ -3,8 +3,8 @@
 
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No(`root` user)           |
-| Default password                                                             | `admin`/`admin` |
+| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No (`root` user)           |
+| Default credentials                                                              | - Username: `admin` <br/> - Password: `admin` |
 | Reverse Proxy Location | `/filebrowser` |
 ***
 
