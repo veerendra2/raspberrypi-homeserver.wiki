@@ -5,7 +5,7 @@
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
 | Default passwords                                                             | [changeme](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/nextcloud/secrets) |
-
+| Reverse Proxy Location | `/nextcloud` |
 ***
 
 * Docker compose project [apps/nextcloud](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/nextcloud)
