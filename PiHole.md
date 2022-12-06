@@ -4,7 +4,7 @@
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default password                                                             | [changeme](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/secrets/pihole_admin_password.txt) |
+| Default Credentials                                                               | - Username: `admin`<br/>- Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/secrets/pihole_admin_password.txt) |
 | Reverse Proxy Location | `/admin` |
 
 ***
