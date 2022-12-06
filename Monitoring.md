@@ -5,7 +5,7 @@
 | Info                                                                         | Status                                                                                                                                      |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
 | Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes                                                                                                                                         |
-| Default password                                                             | [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/secrets/grafana_admin_password.txt) for grafana |
+| Default Credentials for Grafana                                                              | - Username: [`admin`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/grafana/grafana.env#L1)<br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/secrets/grafana_admin_password.txt) |
 | Reverse Proxy Location | - `/grafana` <br/> - `/prometheus`
 
 ***
