@@ -15,4 +15,4 @@
 * [Filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Filebrowser)
 ## Tips and tricks
 * [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
-* [Bluetooth Cheatsheet](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Bluethooth-Config.md)
+* [Bluetooth Cheatsheet](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Bluethooth-Config)
