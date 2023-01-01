@@ -1,6 +1,4 @@
 # Power Optimization Tricks For RPi4
-TODO
-
 
 
 ## Reference
