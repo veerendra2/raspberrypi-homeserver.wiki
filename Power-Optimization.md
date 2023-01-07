@@ -1,5 +1,5 @@
 # Power Optimization
-Disable unused resources in Raspberry PI in order to reduce power consumtion. Right now, ansible playbook is written to provide option to disable below resources([tasks/prepare-pi.yml#L85-L109](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/prepare-pi.yml#L85-L109)), there are
+Disable unused resources on Raspberry PI in order to reduce power consumption. Right now, ansible playbook is written to provide option to disable below resources([tasks/prepare-pi.yml#L85-L109](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/prepare-pi.yml#L85-L109)), there are
 * HDMI
   ```
   # Disable
