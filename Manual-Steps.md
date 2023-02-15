@@ -70,10 +70,10 @@ Configure `hostname`, `user`, `wlan` and `locale` like below by clicking :gear: 
 
    # Set static IP of wlan0
    $ {
-      sudo netplan set ethernets.wlan.dhcp4=false
-      sudo netplan set ethernets.wlan.addresses=[192.168.0.130/24]
-      sudo netplan set ethernets.wlan.gateway4=192.168.0.1
-      sudo netplan set ethernets.wlan.nameservers.addresses=[1.1.1.1]
+      sudo netplan set wifis.wlan0.dhcp4=false
+      sudo netplan set wifis.wlan0.addresses=[192.168.0.130/24]
+      sudo netplan set wifis.wlan0.gateway4=192.168.0.1
+      sudo netplan set wifis.wlan0.nameservers.addresses=[1.1.1.1]
       sudo netplan try
    }
    $ sudo netplan apply
