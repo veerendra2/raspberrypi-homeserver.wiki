@@ -12,6 +12,23 @@ mmcblk0
 ├─mmcblk0p1 vfat     FAT32 system-boot  D7E2-9D99                             104.6M    58% /boot/firmware
 └─mmcblk0p2 ext4     1.0   writable     b09bb4c8-de4d-4ce6-a93f-30c4c9241a58  213.8G     5% /
 ```
+## Create partition
+```
+$ sudo fdisk /dev/sda
+
+Welcome to fdisk (util-linux 2.37.2).
+Changes will remain in memory only, until you decide to write them.
+Be careful before using the write command.
+
+
+Command (m for help):
+
+...
+- Enter 'n' to create partition
+- Enter 'p' to make primary parition
+- Enter '1' to make the partition number 1 (e.g. /dev/sda1)
+- Enter 'w' to write the changes
+```
 
 ## Create file system
 ```
@@ -55,9 +72,9 @@ Be careful before using the write command.
 Command (m for help):
 
 ...
-# Enter p for list of partitions
-# Enter d for delete partion
-
+- Enter 'p' for list of partitions
+- Enter 'd' for delete partition
+- Enter 'w' to write the changes
 ```
 
 ### fstab config
