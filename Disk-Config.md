@@ -1,5 +1,5 @@
 # Disk Configurations
-### List block devices
+## List block devices
 ```
 $ lsblk -f
 NAME        FSTYPE   FSVER LABEL        UUID                                 FSAVAIL FSUSE% MOUNTPOINTS
@@ -13,7 +13,7 @@ mmcblk0
 └─mmcblk0p2 ext4     1.0   writable     b09bb4c8-de4d-4ce6-a93f-30c4c9241a58  213.8G     5% /
 ```
 
-### Create file system
+## Create file system
 ```
 $ sudo mkfs -t ext4 /dev/sda1
 mke2fs 1.46.5 (30-Dec-2021)
@@ -34,15 +34,30 @@ done
 Writing superblocks and filesystem accounting information: done
 ```
 
-### Set `label` to partition
+## Set `label` to partition
 ```
 $ sudo e2label /dev/sda1 usb-ext-hdd1
 ```
 
-### Mount partition
+## Mount partition
 ```
 # Mount
 $ sudo mount -t ext4 /dev/sda1 /media/disk1
+```
+## Delete partition
+```
+$ sudo fdisk /dev/sda
+
+Welcome to fdisk (util-linux 2.37.2).
+Changes will remain in memory only, until you decide to write them.
+Be careful before using the write command.
+
+Command (m for help):
+
+...
+# Enter p for list of partitions
+# Enter d for delete partion
+
 ```
 
 ### fstab config
