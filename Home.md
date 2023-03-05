@@ -1,28 +1,4 @@
 # Raspberry Pi Homeserver
-All apps are deployed with `docker-compose`
+Docker swarm services and networking architecture
 
-## Screenshot
-![image](https://user-images.githubusercontent.com/8393701/203421293-02dcc50e-f029-492c-9884-ba18e555c606.png)
-
-## Networking
-```
-                                   +----------------------------------------------+                 
-                                   |                                +---------+   |                  
-\                   /              |                                | App 1   |   |                 
- \                 /               |                       +------- |         |   |                 
-  \               /                |                       |        |         |   |                 
-   \             /                 |     +---------+       |        +---------+   |                 
-    \           /                  |     |         |       |        +----------+  |                 
-     \         /                   |     |  Nginx  |       |        |          |  |                 
-  +---------------+                |     |  Proxy  |-------|------- | App 2    |  |                 
-  |  WLAN Router  |                |     |         |       |        |          |  |                 
-  |               | -------------- |     |         |       |        +----------+  |                 
-  +---------------+                |     +---------+       |        +----------+  |                 
-                                   |                       |        |          |  |                 
-                                   |                       +------- | App n    |  |                 
-                                   |                                |          |  |                 
-                                   |                                +----------+  |                 
-                                   |              Raspberry Pi                    |                 
-                                   +----------------------------------------------+                 
-
-```
+![Image](https://user-images.githubusercontent.com/8393701/222979280-c05e811c-ab98-4b92-8e85-a51f5a4518d3.png)
