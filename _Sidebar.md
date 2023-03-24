@@ -13,6 +13,7 @@
 * [Jellyfin](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Jellyfin)
 * [Nextcloud](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nextcloud)
 * [Filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Filebrowser)
+* [Torrent](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Torrent)
 ## Tips and tricks
 * [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
 * [Bluetooth Cheatsheet](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Bluethooth-Config)
