@@ -3,23 +3,29 @@
 
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default credentials                                                              | - Username: `admin` <br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/portainer/secrets/portainer_admin_password.txt) |
+| Default credentials                                                              | - Username: `admin` <br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/portainer/secrets/portainer_admin_password.txt) |
 | Reverse Proxy Location | `/portainer` |
 
 ***
 
-* Docker compose project [apps/portainer](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/portainer)
-* Ansible tasks [tasks/portainer.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/portainer.yml)
+* Docker swarm stack [services/portainer](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/portainer)
 
 ## Stack Info
-Below are the docker containers deployed with `docker-compose.yml`
+Docker containers in this stack
 * Portainer
 
 ## Configuration
-| Config | Description |
-| ------ | ----------- |
-| [apps/nginx/locations/portainer.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/portainer.conf) | Nginx reverse proxy config |
+* Traefik reverse proxy locations are configured with labels
+
+```
+$ tree .
+.
+├── docker-stack.yml
+└── secrets
+    └── portainer_admin_password.txt
+
+2 directories, 2 files
+```
 
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/1
