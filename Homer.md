@@ -3,21 +3,54 @@
 
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default passwords                                                             | NA |
-| Reverse Proxy Location | `/` |
+| Traefik reverse Proxy Location | `/` |
 
 ***
 
-* Docker compose project [apps/homer](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/homer)
-* Ansible tasks [tasks/homer.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/homer.yml)
+* Docker compose project [services/homer](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/homer)
 
 ## Stack Info
-Below are the docker containers deployed with `docker-compose.yml`
+Docker containers in this stack
 * Homer
 
 ## Configuration
+* Traefik reverse proxy locations are configured with labels
+
 | Config | Description |
 | ------ | ----------- |
-| [apps/homer/assets](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/homer/assets) | Homer configurations |
-| [apps/nginx/locations/portainer.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/portainer.conf) | Nginx reverse proxy config |
+| [services/homer/assets](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/homer/assets) | Homer configurations |
+
+```
+$ cd services/homer
+$ tree .
+.
+├── assets
+│   ├── config.yml
+│   ├── icons
+│   │   ├── favicon-16x16.png
+│   │   ├── favicon-32x32.png
+│   │   ├── icon-any.png
+│   │   ├── icon-any.svg
+│   │   ├── icon-maskable.png
+│   │   └── safari-pinned-tab.svg
+│   ├── manifest.json
+│   └── tools
+│       ├── filebrowser.png
+│       ├── grafana.png
+│       ├── jackett.png
+│       ├── jellyfin.png
+│       ├── nextcloud.png
+│       ├── pi-hole.png
+│       ├── portainer.png
+│       ├── prometheus.png
+│       ├── qbittorrent.png
+│       ├── radarr.svg
+│       ├── raspberry-pi.png
+│       ├── sample.png
+│       ├── sample2.png
+│       ├── traefik.png
+│       └── ufw.png
+└── docker-stack.yml
+
+4 directories, 24 files
+```
