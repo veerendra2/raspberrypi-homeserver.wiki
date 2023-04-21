@@ -1,30 +1,28 @@
 # Pihole
 > https://pi-hole.net/
+> 
+> Blog: https://veerendra2.github.io/pihole-dhcp-relay/
 
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes           |
-| Default Credentials                                                               | - Username: `admin`<br/>- Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/secrets/pihole_admin_password.txt) |
-| Reverse Proxy Location | `/admin` |
+| Default Credentials                                                               | - Username: `admin`<br/>- Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/secrets/pihole_admin_password.txt) |
+| Traefik Reverse Proxy Location | `/admin` |
 
 ***
 
-* Docker compose project [apps/pihole](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/pihole)
-* Ansible tasks [tasks/pihole.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/pihole.yml). (Also covers steps there are mentioned in [docker-pi-hole#installing-on-ubuntu-or-fedora](https://github.com/pi-hole/docker-pi-hole#installing-on-ubuntu-or-fedora))
+* Docker swarm stack [services/pihole](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/pihole)
+* Pre ansible tasks [tasks/pihole.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/pihole.yml) which are required to run before deploying the service, covers steps mentioned in [docker-pi-hole#installing-on-ubuntu-or-fedora](https://github.com/pi-hole/docker-pi-hole#installing-on-ubuntu-or-fedora))
+* Traefik reverse proxy locations are configured with labels
 
 ## Stack Info
-Below are the docker containers deployed with `docker-compose.yml`
+Docker containers in this stack
 * Pihole
-* DHCP helper
 
 ## Configuration
 | Config | Description |
 | ------ | ----------- |
-| [apps/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/.env) | Pihole configuration |
-| [apps/pihole/dnsmasq.d/80-dhcp-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/80-dhcp-options.conf) | - Extra dhcp configuration when dhcp-helper being used <br/> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
-| [apps/pihole/dnsmasq.d/99-dnsmasq-options.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/dnsmasq.d/99-dnsmasq-options.conf) | - Extra dhcp configuration when dhcp-helper being used <br/> - [More info](https://veerendra2.github.io/pihole-dhcp-relay/) |
-| [apps/pihole/pihole/custom.list](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/pihole/pihole/custom.list) | Custom DNS entries |
-| [apps/nginx/locations/portainer.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/portainer.conf) | Nginx reverse proxy config |
+| [services/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/.env_pihole) | Pihole configuration |
+| [services/pihole/pihole/custom.list](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/pihole/custom.list) | Custom DNS entries |
 
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/10
