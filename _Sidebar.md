@@ -4,7 +4,7 @@
 * [Firewall](https://github.com/veerendra2/raspberrypi-homeserver/wiki/ufw)
 * [GPIO and Fan Controller](https://github.com/veerendra2/raspberrypi-homeserver/wiki/GPIO-and-Fan-Controller)
 * [Power Optimization](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Power-Optimization)
-## Apps
+## Services
 * [Traefik](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Traefik)
 * [PiHole](https://github.com/veerendra2/raspberrypi-homeserver/wiki/PiHole)
 * [Monitoring](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Monitoring)
@@ -17,3 +17,4 @@
 ## Tips and tricks
 * [Disk Configuration](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Disk-Config)
 * [Bluetooth Cheatsheet](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Bluethooth-Config)
+* [Nextcloud backup and restore](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nextcloud-Backup-&-Restore)
