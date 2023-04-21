@@ -24,6 +24,19 @@ Docker containers in this stack
 | [services/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/.env_pihole) | Pihole configuration |
 | [services/pihole/pihole/custom.list](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/pihole/custom.list) | Custom DNS entries |
 
+```
+cd services/pihole
+$ tree .
+.
+├── docker-stack.yml
+├── pihole
+│   └── custom.list
+└── secrets
+    └── pihole_admin_password.txt
+
+3 directories, 3 files
+```
+
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/10
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/5
