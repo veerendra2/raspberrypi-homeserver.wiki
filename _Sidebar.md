@@ -5,7 +5,7 @@
 * [GPIO and Fan Controller](https://github.com/veerendra2/raspberrypi-homeserver/wiki/GPIO-and-Fan-Controller)
 * [Power Optimization](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Power-Optimization)
 ## Apps
-* [Nginx](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Nginx)
+* [Traefik](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Traefik)
 * [PiHole](https://github.com/veerendra2/raspberrypi-homeserver/wiki/PiHole)
 * [Monitoring](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Monitoring)
 * [Potainer](https://github.com/veerendra2/raspberrypi-homeserver/wiki/Portainer)
