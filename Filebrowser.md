@@ -3,24 +3,29 @@
 
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | No (`root` user)           |
 | Default credentials                                                              | - Username: `admin` <br/> - Password: `admin` |
-| Reverse Proxy Location | `/filebrowser` |
+| Traefik reverse Proxy Location | `/filebrowser` |
 ***
 
-* Docker compose project [apps/filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/filebrowser)
-* Ansible tasks [tasks/filebrowser.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/filebrowser.yml)
+* Docker swarm stack [services/filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/filebrowser)
 
 ## Stack Info
-Below are the docker containers deployed with `docker-compose.yml`
+Docker containers in this stack
 * File Browser
 
 ## Configuration
 | Config | Description |
 | ------ | ----------- |
-| [apps/filebrowser/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/filebrowser/.env) | Filebrowser configuration |
-| [apps/filebrowser/docker-compose.yml#L22-L23](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/filebrowser/docker-compose.yml#L22-L23) | Directory mount configuration |
-| [apps/nginx/locations/filebrowser.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/filebrowser.conf) | Nginx reverse proxy config |
+| [services/filebrowser/.env_filebrowser](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/filebrowser/.env_filebrowser) | Filebrowser configuration |
+
+```
+cd services/filebrowser
+$ tree .
+.
+└── docker-stack.yml
+
+1 directory, 1 file
+```
 
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/9
