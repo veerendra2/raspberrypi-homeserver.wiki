@@ -19,6 +19,7 @@ Docker containers in this stack
 
 ## Configuration
 * Traefik reverse proxy locations are configured with labels
+
 | Config | Description |
 | ------ | ----------- |
 | [services/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/.env_pihole) | Pihole configuration |
