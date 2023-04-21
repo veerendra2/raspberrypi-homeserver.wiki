@@ -4,7 +4,7 @@
 | | |
 | ---------------------------------------------------------------------------- | -------------------------- |
 | Default credentials                                                              | - Username: `admin` <br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/portainer/secrets/portainer_admin_password.txt) |
-| Reverse Proxy Location | `/portainer` |
+| Traefik reverse Proxy Location | `/portainer` |
 
 ***
 
