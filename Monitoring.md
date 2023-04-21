@@ -4,17 +4,16 @@
 
 | Info                                                                         | Status                                                                                                                                      |
 | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Enable [userns-remap](https://docs.docker.com/engine/security/userns-remap/) | Yes                                                                                                                                         |
-| Default Credentials for Grafana                                                              | - Username: [`admin`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/grafana/grafana.env#L1)<br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/secrets/grafana_admin_password.txt) |
-| Reverse Proxy Location | - `/grafana` <br/> - `/prometheus`
+| Default Credentials for Grafana                                                              | - Username: [`admin`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/monitoring/grafana/.env_grafana)<br/> - Password: [`changeme`](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/monitoring/secrets/grafana_admin_password.txt) |
+| Traefik Reverse Proxy Location | - `/grafana` <br/> - `/prometheus`
 
 ***
 
-* Docker compose project [apps/monitoring](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/apps/monitoring)
-* Ansible tasks [tasks/monitoring.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/monitoring.yml)
+* Docker swarm stack [services/monitoring](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/monitoring)
 
 ## Stack Info
-This stack includes below components and its dashboards in grafana
+Docker containers in this stack
+
 * Prometheus
 * Grafana
 * cAdvisor
@@ -22,13 +21,43 @@ This stack includes below components and its dashboards in grafana
 * Node exporter
 * Speedtest exporter
 
-## Other Configuration
-| Config                                                                                                                                          | Description                               |
-| ----------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------- |
-| [apps/monitoring/docker-compose.yml#L33](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/docker-compose.yml#L33) | Sub-path `/prometheus/` configuration     |
-| [apps/monitoring/grafana/grafana.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/monitoring/grafana/grafana.env#L5) | Grafana configuration        |
-| [apps/nginx/locations/prometheus.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/prometheus.conf)     | Nginx reverse proxy config for Prometheus |
-| [apps/nginx/locations/grafana.conf](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/apps/nginx/locations/grafana.conf)           | Nginx reverse proxy config Grafana        |
+## Configuration
+* Traefik reverse proxy is configured with labels
+
+| Config | Description |
+| ------ | ----------- |
+| [services/monitoring/grafana](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/monitoring/grafana) | Grafana related |
+| [services/monitoring/prometheus](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/monitoring/prometheus) | Prometheus related |
+| [services/monitoring/blackbox](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/monitoring/blackbox) | Blackbox related |
+
+```
+$ cd services/monitoring
+$ tree .
+.
+├── blackbox
+│   └── blackbox.yml
+├── docker-stack.yml
+├── grafana
+│   └── provisioning
+│       ├── dashboards
+│       │   ├── blackbox.json
+│       │   ├── dashboard.yml
+│       │   ├── docker_containers.json
+│       │   ├── docker_host.json
+│       │   ├── internet-connection.json
+│       │   ├── monitor_services.json
+│       │   └── node-exporter-full.json
+│       └── datasources
+│           └── datasource.yml
+├── prometheus
+│   ├── alert.rules
+│   ├── pinghosts.yml
+│   └── prometheus.yml
+└── secrets
+    └── grafana_admin_password.txt
+
+8 directories, 14 files
+```
 
 ## References
 * https://github.com/veerendra2/raspberrypi-homeserver/issues/34#issuecomment-1326854587
