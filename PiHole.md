@@ -12,13 +12,13 @@
 
 * Docker swarm stack [services/pihole](https://github.com/veerendra2/raspberrypi-homeserver/tree/main/services/pihole)
 * Pre ansible tasks [tasks/pihole.yml](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/tasks/pihole.yml) which are required to run before deploying the service, covers steps mentioned in [docker-pi-hole#installing-on-ubuntu-or-fedora](https://github.com/pi-hole/docker-pi-hole#installing-on-ubuntu-or-fedora))
-* Traefik reverse proxy locations are configured with labels
 
 ## Stack Info
 Docker containers in this stack
 * Pihole
 
 ## Configuration
+* Traefik reverse proxy locations are configured with labels
 | Config | Description |
 | ------ | ----------- |
 | [services/pihole/.env](https://github.com/veerendra2/raspberrypi-homeserver/blob/main/services/pihole/.env_pihole) | Pihole configuration |
