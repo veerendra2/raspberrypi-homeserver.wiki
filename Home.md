@@ -1,4 +1,3 @@
-# Raspberry Pi Homeserver
-Docker swarm services and networking architecture
+# Raspberry Pi Homeserver Docs
 
-![Image](https://user-images.githubusercontent.com/8393701/222979280-c05e811c-ab98-4b92-8e85-a51f5a4518d3.png)
+![Image](https://user-images.githubusercontent.com/8393701/235324714-75620112-a89b-4d10-ab9d-2e44de75d36b.jpg)
